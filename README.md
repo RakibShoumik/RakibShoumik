@@ -1,6 +1,6 @@
 ## Hi, I'm Syed Rakibul Hasan
 
-**Data Analyst · Statistician · Machine Learning** · Dhaka, Bangladesh
+**Data Analyst · Statistician · Machine Learning** · Dhaka, Bangladesh · **[Portfolio site](https://rakibshoumik.github.io/)**
 
 I'm a statistician with an MSc in Applied Statistics and Data Science from Jahangirnagar University.
 I like taking messy data and finding out what it really says, and explaining the answer in plain language.
