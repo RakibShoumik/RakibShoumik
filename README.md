@@ -11,6 +11,7 @@ I like taking messy data and finding out what it really says, and explaining the
 
 | Project | What it shows | Tools |
 |---|---|---|
+| **[Customer Churn Lab](https://github.com/RakibShoumik/customer-churn-survival)** · [live dashboard](https://rakibshoumik.github.io/customer-churn-survival/) | Studies when, why and which of 7,043 telecom customers leave. Kaplan-Meier curves, a Cox model stratified by contract, three classifiers (best ROC AUC 0.851), k-means segments and an interactive retention what-if simulator. | Python, lifelines, scikit-learn, Plotly, GitHub Actions |
 | **[Credit Risk Prediction with Explainable AI](https://github.com/RakibShoumik/credit-risk-explainable-ai)** | Predicts which of 30,000 credit card customers will default. Compares logistic regression, random forest and XGBoost (ROC AUC 0.78) and explains each prediction with SHAP. | Python, scikit-learn, XGBoost, SHAP |
 | **[Online Retail: SQL Business Analysis](https://github.com/RakibShoumik/sql-business-dashboard)** · [live dashboard](https://rakibshoumik.github.io/sql-business-dashboard/) | Loads about 1 million sales records into MySQL, cleans them, designs a normalised database and answers 11 business questions with SQL. | MySQL, SQL window functions, Python, Plotly |
 
@@ -21,7 +22,7 @@ I like taking messy data and finding out what it really says, and explaining the
 
 ### Skills
 
-- **Statistics:** regression, hypothesis testing, sampling and survey design
-- **Machine learning:** classification models, model evaluation, explainable AI (SHAP)
+- **Statistics:** regression, hypothesis testing, survival analysis (Kaplan-Meier, Cox regression), sampling and survey design
+- **Machine learning:** classification models, clustering (k-means), model evaluation, explainable AI (SHAP)
 - **Data:** SQL (MySQL), database design, data cleaning
 - **Tools:** R (RStudio), Python, SPSS, Excel
